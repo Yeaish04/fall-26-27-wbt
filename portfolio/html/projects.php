@@ -8,6 +8,14 @@
 </head>
 
 <body>
+
+
+    <nav>
+        <a href="html/contactme.php">contact me</a>
+        <a href="html/education.php">education</a>
+        <a href="html/experience.php">experience</a>
+        <a href="../index.php">home</a>
+    </nav>
     <img src="../image/graphics_project_dayScene.png" alt="ComputerGraphics_Project_DayScene" width="150" height="150">
     <img src="../image/graphics_project_nightScene.png" alt="ComputerGraphics_Project_DayScene" width="150"
         height="150">

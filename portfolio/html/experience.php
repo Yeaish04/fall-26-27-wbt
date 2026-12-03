@@ -8,6 +8,14 @@
 </head>
 
 <body>
+
+
+    <nav>
+        <a href="html/contactme.php">contact me</a>
+        <a href="html/education.php">education</a>
+        <a href="html/projects.php">project</a>
+        <a href="../index.php">home</a>
+    </nav>
     <h1>Experience</h1>
     <a href="https://blog.google/authors/sundar-pichai/"><img src="../image/google.png" alt="GOOGLE_LOGO" width="150"
             height="150"></a>

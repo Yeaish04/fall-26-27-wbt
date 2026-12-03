@@ -2,6 +2,13 @@
 <html lang="en">
 
 <head>
+    
+    <nav>
+        <a href="html/contactme.php">contact me</a>
+        <a href="html/education.php">education</a>
+        <a href="html/experience.php">experience</a>
+        <a href="html/projects.php">project</a>
+    </nav>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>

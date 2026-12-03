@@ -8,6 +8,14 @@
 </head>
 
 <body>
+
+
+    <nav>
+        <a href="html/contactme.php">contact me</a>
+        <a href="html/experience.php">experience</a>
+        <a href="html/projects.php">project</a>
+        <a href="../index.php">home</a>
+    </nav>
     <img src="../image/aiub.png
     " alt="AIUB_LOGO" width="150" height="150">
     <h1>America International University-Bangladesh</h1>
